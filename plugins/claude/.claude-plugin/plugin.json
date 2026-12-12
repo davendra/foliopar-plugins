@@ -1,11 +1,13 @@
 {
   "name": "foliopar",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
     "name": "Foliopar"
   },
   "repository": "https://github.com/davendra/foliopar-plugins",
   "homepage": "https://foliopar.com/plugins",
   "description": "Review fund accounts, check waterfalls, draft LP reports and organise due diligence.",
-  "privacyPolicyUrl": "https://foliopar.com/plugins#privacy"
+  "privacyPolicyUrl": "https://github.com/davendra/foliopar-plugins/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/davendra/foliopar-plugins/issues",
+  "documentationUrl": "https://github.com/davendra/foliopar-plugins#readme"
 }

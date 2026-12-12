@@ -45,7 +45,7 @@ Call foliopar_demo_returns with {}. Expect synthetic true, TVPI 1.30x, DPI 0.40x
 
 Compare the version and checksum in the index. Verify a fresh archive before replacing the previous upload or extracted directory. Keep the previous ZIP for rollback. To remove, uninstall the uploaded plugin or omit --plugin-dir on the next launch. Disconnect separately added servers in connector settings.
 
-[Privacy](https://foliopar.com/plugins#privacy) · [Setup guide](https://foliopar.com/plugins)
+[Privacy](https://github.com/davendra/foliopar-plugins/blob/main/PRIVACY.md) · [Setup guide](https://foliopar.com/plugins)
 
 ## Included skills
 
@@ -56,7 +56,7 @@ Compare the version and checksum in the index. Verify a fresh archive before rep
 - [expense-allocation](https://foliopar.com/plugins/skills/expense-allocation/SKILL.md) — Check shared invoices against an agreed allocation policy.
 - [fund-multiples](https://foliopar.com/plugins/skills/fund-multiples/SKILL.md) — Reconcile TVPI, DPI and RVPI for a private fund or demonstrate Foliopar returns using sample cash flows.
 - [lp-report](https://foliopar.com/plugins/skills/lp-report/SKILL.md) — Draft an investor update from approved quarter-end figures and commentary.
-- [management-fee-check](https://foliopar.com/plugins/skills/management-fee-check/SKILL.md) — Recalculate a management fee invoice against supplied terms and offsets.
+- [management-fee-check](https://foliopar.com/plugins/skills/management-fee-check/SKILL.md) — Recalculate a management fee invoice against the agreed fee basis and offsets.
 - [nav-bridge](https://foliopar.com/plugins/skills/nav-bridge/SKILL.md) — Reconcile opening and closing fund NAV across a reporting period.
 - [pacing-review](https://foliopar.com/plugins/skills/pacing-review/SKILL.md) — Compare baseline and stressed private fund pacing over eight quarters, including liquidity needs and ending NAV.
 - [quarter-close](https://foliopar.com/plugins/skills/quarter-close/SKILL.md) — Organise close dependencies and identify missing sign-offs.
@@ -64,3 +64,12 @@ Compare the version and checksum in the index. Verify a fresh archive before rep
 - [unfunded-commitment](https://foliopar.com/plugins/skills/unfunded-commitment/SKILL.md) — Track remaining callable commitments and eligible recalls by investor.
 - [valuation-review](https://foliopar.com/plugins/skills/valuation-review/SKILL.md) — Separate changes in holdings from price and exchange rate effects.
 - [waterfall-review](https://foliopar.com/plugins/skills/waterfall-review/SKILL.md) — Trace a distribution through specified capital, preference and carry tiers.
+
+
+## Example prompts
+
+- Compare two calls of £50 each with receipts of £45 and £55. Show both investor differences.
+- Reconcile £100 of opening NAV, £20 contributions, £8 distributions and £6 net gains to reported NAV of £117.
+- Trace £150 through £100 capital and £10 preference to LPs, no catch-up and an 80/20 LP/GP residual split.
+
+[Support](https://github.com/davendra/foliopar-plugins/issues) · [Documentation](https://github.com/davendra/foliopar-plugins#readme)
