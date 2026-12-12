@@ -2,6 +2,7 @@
 
 # <img src="plugins/claude/assets/icon.png" width="36" alt=""> Foliopar for private fund teams
 
+[![Install on Claude](https://img.shields.io/badge/Install_on_Claude-Official_directory-005c4b?logo=claude&logoColor=white)](https://claude.ai/customize/plugins/id/bf5941db-9ca1-40aa-b873-50c6363979e0%40anthropic-plugin-directory?via=directory)
 [![Latest release](https://img.shields.io/github/v/release/davendra/foliopar-plugins?color=005c4b&label=Release)](https://github.com/davendra/foliopar-plugins/releases/latest)
 [![15 skills](https://img.shields.io/badge/Skills-15-005c4b)](#skill-library)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-listed-005c4b)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.davendra%2Ffoliopar/versions/latest)
@@ -28,10 +29,11 @@ The reported balance is **£1m below** the calculated close. Check settlement cu
 
 | Client | Route | What you get |
 |---|---|---|
+| Claude Code, Cowork and Claude apps | [Install on Claude](https://claude.ai/customize/plugins/id/bf5941db-9ca1-40aa-b873-50c6363979e0%40anthropic-plugin-directory?via=directory) | Official directory listing with 15 skills |
 | 💬 ChatGPT web | [Upload the ChatGPT ZIP](#chatgpt-web) | 15 skills and the sample MCP configuration |
 | ⌘ Claude Code | [GitHub marketplace](#claude-code) or extracted ZIP | 15 namespaced skills and the sample server |
 | ⌨️ Codex | [GitHub marketplace](#codex) | 15 skills and the sample MCP configuration |
-| 🔌 Claude web, Desktop or another MCP client | [Remote connector](#connect-the-sample-server) | Two fixed sample tools only |
+| 🔌 MCP-only setup | [Remote connector](#connect-the-sample-server) | Two fixed sample tools only |
 
 Choose one installation route per client. Check workspace permissions before adding plugins. The GitHub marketplace is maintained by Foliopar. The official MCP Registry lists the remote server separately.
 
