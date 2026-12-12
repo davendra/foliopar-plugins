@@ -1,0 +1,48 @@
+{
+  "name": "foliopar",
+  "version": "1.1.0",
+  "author": {
+    "name": "Foliopar"
+  },
+  "repository": "https://github.com/davendra/foliopar-plugins",
+  "homepage": "https://foliopar.com/plugins",
+  "description": "Review fund accounts, check waterfalls, draft LP reports and organise due diligence.",
+  "packages": {
+    "chatgpt": {
+      "url": "https://foliopar.com/plugins/foliopar-chatgpt-1.1.0.zip",
+      "sha256": "9644616df64f6049263e567e48e8831d8cb10fb354ae7ef4d5e9a279db49aece"
+    },
+    "claude": {
+      "url": "https://foliopar.com/plugins/foliopar-claude-1.1.0.zip",
+      "sha256": "ed05e7942f86f321e42f8ee732a9e80360fa78c73d63cb9364ee049a92c757f2"
+    }
+  },
+  "instructions": "https://foliopar.com/plugins/install.md",
+  "skills": [
+    "https://foliopar.com/plugins/skills/bank-reconciliation/SKILL.md",
+    "https://foliopar.com/plugins/skills/capital-call-check/SKILL.md",
+    "https://foliopar.com/plugins/skills/ddq-evidence/SKILL.md",
+    "https://foliopar.com/plugins/skills/distribution-check/SKILL.md",
+    "https://foliopar.com/plugins/skills/expense-allocation/SKILL.md",
+    "https://foliopar.com/plugins/skills/fund-multiples/SKILL.md",
+    "https://foliopar.com/plugins/skills/lp-report/SKILL.md",
+    "https://foliopar.com/plugins/skills/management-fee-check/SKILL.md",
+    "https://foliopar.com/plugins/skills/nav-bridge/SKILL.md",
+    "https://foliopar.com/plugins/skills/pacing-review/SKILL.md",
+    "https://foliopar.com/plugins/skills/quarter-close/SKILL.md",
+    "https://foliopar.com/plugins/skills/side-letter-tracker/SKILL.md",
+    "https://foliopar.com/plugins/skills/unfunded-commitment/SKILL.md",
+    "https://foliopar.com/plugins/skills/valuation-review/SKILL.md",
+    "https://foliopar.com/plugins/skills/waterfall-review/SKILL.md"
+  ],
+  "mcp": {
+    "url": "https://foliopar.com/mcp",
+    "transport": "streamable-http",
+    "auth": "none",
+    "data": "synthetic only",
+    "tools": [
+      "foliopar_demo_returns",
+      "foliopar_demo_pacing"
+    ]
+  }
+}

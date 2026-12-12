@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "foliopar": {
+      "type": "http",
+      "url": "https://foliopar.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "foliopar",
+  "version": "1.1.0",
+  "author": {
+    "name": "Foliopar"
+  },
+  "repository": "https://github.com/davendra/foliopar-plugins",
+  "homepage": "https://foliopar.com/plugins",
+  "description": "Review fund accounts, check waterfalls, draft LP reports and organise due diligence."
+}

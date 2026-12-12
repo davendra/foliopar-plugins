@@ -1,0 +1,14 @@
+{
+  "name": "foliopar",
+  "owner": {
+    "name": "Foliopar"
+  },
+  "description": "Review fund accounts, check waterfalls, draft LP reports and organise due diligence.",
+  "plugins": [
+    {
+      "name": "foliopar",
+      "description": "Review fund accounts, check waterfalls, draft LP reports and organise due diligence.",
+      "source": "./plugins/claude"
+    }
+  ]
+}

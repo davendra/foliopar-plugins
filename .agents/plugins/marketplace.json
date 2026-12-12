@@ -1,0 +1,20 @@
+{
+  "name": "foliopar",
+  "interface": {
+    "displayName": "Foliopar"
+  },
+  "plugins": [
+    {
+      "name": "foliopar",
+      "source": {
+        "source": "local",
+        "path": "./plugins/chatgpt"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
